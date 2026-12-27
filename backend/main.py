@@ -67,8 +67,9 @@ def lint_service(dockerfile: str):
     return []
 
 def layer_profiler(dockerfile: str):
-    # TODO: implement BuildKit-based layer profiling
-    return []
+    from layer_profiler import profile_layers
+
+    return profile_layers(dockerfile)
 
 def ai_optimize(dockerfile: str):
     # AI optimization via OpenAI GPT-4
